@@ -60,14 +60,15 @@ So the result is customer_number 3.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 372 ms (beats 96.21%)  
+**Runtime:** 390 ms (beats 88.69%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-26T12:25:01.247Z  
+**Submitted:** 2026-12-27T12:40:32.497Z  
 
 ```sql
 # Write your MySQL query statement below
-select customer_number from orders group by customer_number 
-order by count(customer_number) desc limit 1;
+select customer_number from orders
+group by customer_number 
+order by count(*) desc limit 1;
 ```
 
 ---
